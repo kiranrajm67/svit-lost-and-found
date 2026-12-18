@@ -1,0 +1,6 @@
+{
+  "name": "SVIT Lost & Found",
+  "description": "Campus Lost and Found Application for Sai Vidya Institute of Technology — report lost or found items, match belongings, and verify claims securely.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
